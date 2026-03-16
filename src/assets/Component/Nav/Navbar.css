@@ -1,0 +1,26 @@
+.navdsn{
+    background-color: rgb(173, 206, 206);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+
+}
+.nav-left {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.nav-left img{
+    max-width: 90px;
+    height: 80px;
+    border-radius: 100%;
+
+}
+.nav-right{
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+    justify-content: space-between;
+
+}
